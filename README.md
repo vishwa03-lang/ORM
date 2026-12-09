@@ -52,4 +52,4 @@ admin.site.register(Car,CarAdmin)
 
 
 ## RESULT
-Thus the program for creating car inventory database database using ORM hass been executed successfully
+Thus the program for creating car inventory database database using ORM hass been executed successfully.
