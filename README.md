@@ -23,11 +23,31 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+Settings.py
+Importos
+ALLOWED_HOSTS=['*']
+INSTALLED_APPS=[
+‘ormapp’
+]
+models.py
+from django.db import models
+fromd jango.contrib import admin
+class Car(models.Model):
+    name=models.CharField(max_length=100)
+    model=models.CharField(max_length=100)
+    year=models.IntegerField()
+    price=models.DecimalField(max_digits=10,decimal_places=2)
+class CarAdmin(admin.ModelAdmin):
+    list_display=('name','model','year','price')
 
+admin.py
+from django.contrib import admin
+from.models importCar,CarAdmin
+admin.site.register(Car,CarAdmin)
 
 
 ## OUTPUT
-
+![alt text](<Screenshot 2026-12-09 125522-2.png>)
 
 
 
