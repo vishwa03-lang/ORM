@@ -23,6 +23,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+```
 Settings.py
 Importos
 ALLOWED_HOSTS=['*']
@@ -44,6 +45,7 @@ admin.py
 from django.contrib import admin
 from.models importCar,CarAdmin
 admin.site.register(Car,CarAdmin)
+```
 
 
 ## OUTPUT
